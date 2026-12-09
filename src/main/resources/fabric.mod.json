@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "alwayssprint",
+	"version": "${version}",
+	"name": "Always Sprint",
+	"description": "Always sprints while you move forward. Client-side only, no config, no keybind.",
+	"authors": [
+		"RKY Gamer 95"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.rkygamer.alwayssprint.AlwaysSprintClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
